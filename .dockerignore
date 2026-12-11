@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.git/
+figures/
+metrics/
+scripts/
+checkpoints/
+tests/
+*.ipynb
+*.tar.gz
+*.md
+*.txt
+!requirements.txt
+*.json
